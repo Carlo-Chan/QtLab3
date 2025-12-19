@@ -35,9 +35,19 @@ bool IDatabase::searchPatient(QString filter)
 bool IDatabase::deleteCurrentPatient()
 {
     QModelIndex curIndex = thePatientSelection->currentIndex(); //获取当前选择单元格的模型索引
+
+    //检查索引是否有效
+    //如果没有选中任何行，curIndex.isValid() 为 false，直接返回，避免崩溃
+    if (!curIndex.isValid()) {
+        return false;
+    }
+
+    //执行删除操作
     patientTabModel->removeRow(curIndex.row());
     patientTabModel->submitAll();
     patientTabModel->select();
+
+    return true;
 }
 
 bool IDatabase::submitPatientEdit()

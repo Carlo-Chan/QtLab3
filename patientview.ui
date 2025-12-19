@@ -28,12 +28,20 @@
        <property name="text">
         <string>查找</string>
        </property>
+       <property name="icon">
+        <iconset resource="Lab3.qrc">
+         <normaloff>:/img/search.svg</normaloff>:/img/search.svg</iconset>
+       </property>
       </widget>
      </item>
      <item>
       <widget class="QPushButton" name="btAdd">
        <property name="text">
         <string>添加</string>
+       </property>
+       <property name="icon">
+        <iconset resource="Lab3.qrc">
+         <normaloff>:/img/plus.svg</normaloff>:/img/plus.svg</iconset>
        </property>
       </widget>
      </item>
@@ -42,12 +50,20 @@
        <property name="text">
         <string>删除</string>
        </property>
+       <property name="icon">
+        <iconset resource="Lab3.qrc">
+         <normaloff>:/img/trash.svg</normaloff>:/img/trash.svg</iconset>
+       </property>
       </widget>
      </item>
      <item>
       <widget class="QPushButton" name="btEdit">
        <property name="text">
         <string>修改</string>
+       </property>
+       <property name="icon">
+        <iconset resource="Lab3.qrc">
+         <normaloff>:/img/pencil.svg</normaloff>:/img/pencil.svg</iconset>
        </property>
       </widget>
      </item>
@@ -58,6 +74,8 @@
    </item>
   </layout>
  </widget>
- <resources/>
+ <resources>
+  <include location="Lab3.qrc"/>
+ </resources>
  <connections/>
 </ui>
