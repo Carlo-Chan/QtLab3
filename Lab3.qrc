@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img/login.svg</file>
+        <file>img/logout.svg</file>
+        <file>img/sync.svg</file>
+        <file>img/arrow-left.svg</file>
+    </qresource>
+</RCC>
